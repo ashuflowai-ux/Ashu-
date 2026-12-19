@@ -1,0 +1,6 @@
+{
+  "name": "Optica Pro",
+  "description": "Pro camera with LMC-grade live filters, 140x super zoom, auto Moon exposure, HDR bracketing, Open Gate and 4K video recording.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">Optica Pro</string>
+
+    <!-- Modes -->
+    <string name="mode_photo">PHOTO</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="mode_pro">PRO</string>
+    <string name="mode_night">NIGHT</string>
+
+    <!-- Controls & Content Descriptions -->
+    <string name="cd_shutter_photo">Capture photo</string>
+    <string name="cd_shutter_video_start">Start video recording</string>
+    <string name="cd_shutter_video_stop">Stop video recording</string>
+    <string name="cd_pause_video">Pause video recording</string>
+    <string name="cd_resume_video">Resume video recording</string>
+    <string name="cd_video_snapshot">Capture still photo while recording</string>
+    <string name="cd_switch_camera">Switch front or back camera</string>
+    <string name="cd_open_gallery">Open gallery</string>
+    <string name="cd_toggle_filters">Toggle color filters</string>
+    <string name="cd_toggle_settings">Open camera settings</string>
+    <string name="cd_toggle_flash">Cycle flash mode</string>
+    <string name="cd_toggle_hdr">Cycle HDR mode</string>
+    <string name="cd_toggle_moon">Toggle Moon auto-exposure mode</string>
+    <string name="cd_toggle_timer">Cycle self-timer</string>
+    <string name="cd_toggle_grid">Cycle viewfinder grid</string>
+    <string name="cd_toggle_level">Toggle horizon level</string>
+    <string name="cd_toggle_histogram">Toggle live histogram</string>
+    <string name="cd_toggle_audio">Toggle microphone audio</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_share">Share media</string>
+    <string name="cd_delete">Delete media</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_captured_preview">Captured photo or video</string>
+    <string name="cd_reset_pro">Reset manual controls to auto</string>
+
+    <!-- Permission Screen -->
+    <string name="perm_title">Precision Optics Ready</string>
+    <string name="perm_subtitle">Grant camera access to unlock multi-lens switching, 140x super zoom, live film profiles, HDR bracketing, Moon auto-exposure, and 4K/Open Gate video.</string>
+    <string name="perm_enable_camera">Enable Camera</string>
+    <string name="perm_camera_denied">Camera permission is required to open the viewfinder. You can grant it in App Settings.</string>
+    <string name="perm_open_settings">Open Settings</string>
+    <string name="perm_camera_feature_lens">UW · 1x · Tele · Front</string>
+    <string name="perm_camera_feature_zoom">140x Super Zoom</string>
+    <string name="perm_camera_feature_moon">Auto Moon ISO/SS</string>
+    <string name="perm_camera_feature_filters">12 Film Profiles</string>
+
+    <!-- Settings / Sheets -->
+    <string name="resolution_sheet_title">Video Resolution &amp; FPS</string>
+    <string name="resolution_sheet_subtitle">Queries sensor hardware streams directly. Unsupported modes automatically lock to the nearest native stream.</string>
+    <string name="settings_sheet_title">Camera Settings</string>
+    <string name="settings_aspect_ratio">Photo Aspect Ratio</string>
+    <string name="settings_grid">Composition Grid</string>
+    <string name="settings_level">Horizon Level</string>
+    <string name="settings_histogram">Live Histogram</string>
+    <string name="settings_hdr_fusion">HDR Multi-Frame Fusion</string>
+    <string name="settings_super_zoom">Super-Res Zoom Enhancement</string>
+    <string name="settings_auto_moon">Auto Moon Exposure Detection</string>
+    <string name="settings_haptics">Shutter &amp; Dial Haptics</string>
+    <string name="settings_mirror_front">Mirror Front Selfies</string>
+    <string name="settings_save_raw_info">Watermark Info Stamp</string>
+    <string name="settings_video_codec">HEVC (H.265) Video Encoding</string>
+    <string name="settings_moon_sensitivity">Moon Exposure Bias</string>
+
+    <!-- Status Badges -->
+    <string name="badge_moon_auto">MOON AUTO</string>
+    <string name="badge_moon_lock">MOON LOCK</string>
+    <string name="badge_ae_af_lock">AE/AF LOCK</string>
+    <string name="badge_processing_hdr">Fusing HDR…</string>
+    <string name="badge_processing_zoom">Enhancing Zoom…</string>
+    <string name="badge_processing_night">Stacking Night…</string>
+    <string name="badge_saved">Saved to Gallery</string>
+    <string name="badge_video_saved">Video Saved</string>
+    <string name="badge_super_res">SUPER-RES</string>
+    <string name="gallery_empty_title">No Captures Yet</string>
+    <string name="gallery_empty_subtitle">Photos and videos you shoot in Optica Pro appear here immediately and save directly to DCIM/OpticaPro.</string>
+    <string name="gallery_open_system">System Gallery</string>
+</resources>
